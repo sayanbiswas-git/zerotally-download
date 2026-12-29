@@ -195,14 +195,17 @@
               <span class="dl-badge">Recommended</span>
             </div>
             <h3>Windows</h3>
-            <div class="dl-file mono">ZeroTally-Setup.exe · 45 MB</div>
-            <p class="dl-desc">Standard Windows 10/11 setup wizard. No admin prompt, Start Menu &amp; Desktop shortcuts, zero terminal window.</p>
+            <div class="dl-file mono">Microsoft Store · Windows 10/11</div>
+            <p class="dl-desc">Signed by Microsoft — zero SmartScreen warnings and automatic updates. No admin prompt, zero terminal window.</p>
             <div class="dl-actions">
-              <a href="#download" class="btn btn-secondary btn-full" id="dlWindowsBtn" data-dl-platform="windows">
-                Download for Windows
+              <a href="https://apps.microsoft.com/detail/9MTMGJQHH7BN" target="_blank" rel="noopener" class="btn btn-secondary btn-full" id="dlWindowsBtn">
+                Get from Microsoft Store
               </a>
-              <a href="#download" class="dl-sublink hidden" id="dlWindowsPortableLink" data-dl-platform="windows-portable">
-                Portable .exe (no install)
+              <a href="ms-windows-store://pdp/?productid=9MTMGJQHH7BN" class="dl-sublink" id="dlWindowsStoreDeepLink">
+                Open in Store app
+              </a>
+              <a href="https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally-Setup.exe" class="dl-sublink" id="dlWindowsSetupLink" data-dl-platform="windows" download>
+                Direct Setup .exe (unsigned · 45 MB)
               </a>
             </div>
           </article>
@@ -259,7 +262,7 @@
             </div>
             <h3>Windows Portable</h3>
             <div class="dl-file mono">ZeroTally.exe · 44 MB</div>
-            <p class="dl-desc">Single executable with no installer wizard. Put it on a USB drive or Desktop and double-click to run.</p>
+            <p class="dl-desc">Single unsigned executable with no installer wizard (Windows may show SmartScreen). Put it on a USB drive or Desktop and run.</p>
             <div class="dl-actions">
               <a href="https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally.exe" class="btn btn-secondary btn-full" id="dlPortableBtn" download>
                 Download Portable .exe
@@ -272,15 +275,15 @@
           <div class="dl-install-step">
             <span class="dl-install-num mono">01</span>
             <div>
-              <strong>Download Installer</strong>
-              <span>Pick Windows, macOS, or Linux — no separate Python install.</span>
+              <strong>Install from Store or Download</strong>
+              <span>Windows users get zero SmartScreen warnings via the Microsoft Store.</span>
             </div>
           </div>
           <div class="dl-install-step">
             <span class="dl-install-num mono">02</span>
             <div>
-              <strong>Run Setup Wizard</strong>
-              <span>Click Next → Install → Finish. Zero terminal commands or popups.</span>
+              <strong>One-Click Setup</strong>
+              <span>Click Get in Microsoft Store (or run Setup). Zero terminal popups.</span>
             </div>
           </div>
           <div class="dl-install-step">
@@ -465,9 +468,9 @@
         <span>ZeroTally Accounting Workstation</span>
       </div>
       <div class="footer-links">
+        <a href="https://apps.microsoft.com/detail/9MTMGJQHH7BN" target="_blank" rel="noopener">Microsoft Store</a>
         <a href="#download">Download</a>
-        <a href="#download">Download App</a>
-        <a href="#download">How It Works</a>
+        <a href="#workflow">How It Works</a>
         <a href="https://sayanbiswas-git.github.io/zerotally-download/downloads/SHA256SUMS.txt" target="_blank" rel="noopener">SHA-256 Checksums</a>
       </div>
     </div>
@@ -499,6 +502,8 @@ git push origin v1.0.0
   <script>
     window.ZEROTALLY_RELEASES_URL = "https://sayanbiswas-git.github.io/zerotally-download/downloads";
     window.ZEROTALLY_APP_VERSION = "1.1.0";
+    window.ZEROTALLY_MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9MTMGJQHH7BN";
+    window.ZEROTALLY_MICROSOFT_STORE_DEEP_LINK = "ms-windows-store://pdp/?productid=9MTMGJQHH7BN";
   </script>
   <script src="landing.js" defer></script>
 </body>

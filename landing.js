@@ -205,7 +205,7 @@ function setButtonPrimary(el, makePrimary) {
 
 const detectedOS = detectOS();
 const OS_LABELS = {
-  windows: "Download for Windows",
+  windows: "Get from Microsoft Store",
   macos: "Download for macOS",
   linux: "Download for Linux",
 };
@@ -220,6 +220,15 @@ function highlightRecommendedOS() {
   const heroBtn = document.getElementById("heroDownloadBtn");
   if (heroBtn && OS_LABELS[detectedOS]) {
     heroBtn.textContent = OS_LABELS[detectedOS];
+  }
+  const storeUrl =
+    typeof window.ZEROTALLY_MICROSOFT_STORE_URL === "string"
+      ? window.ZEROTALLY_MICROSOFT_STORE_URL.trim()
+      : "";
+  if (heroBtn && detectedOS === "windows" && /^https?:\/\//i.test(storeUrl)) {
+    heroBtn.setAttribute("href", storeUrl);
+    heroBtn.setAttribute("target", "_blank");
+    heroBtn.setAttribute("rel", "noopener");
   }
 }
 
@@ -284,9 +293,9 @@ function applyDownloadConfig(cfg) {
   };
 
   const map = [
-    ["dlWindowsBtn", downloadState.urls.windows],
+    ["dlWindowsSetupLink", downloadState.urls.windows],
     ["dlWindowsPortableLink", downloadState.urls["windows-portable"]],
-        ["dlLinuxBtn", downloadState.urls.linux],
+    ["dlLinuxBtn", downloadState.urls.linux],
   ];
   map.forEach(([id, url]) => {
     const el = document.getElementById(id);

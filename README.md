@@ -4,7 +4,9 @@ Public download website and compiled desktop installers for **ZeroTally**.
 *(Application source code is kept in a separate private repository.)*
 
 - **Download Website:** https://sayanbiswas-git.github.io/zerotally-download/
-- **Windows Setup (`ZeroTally-Setup.exe`):** https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally-Setup.exe
-- **Windows Portable (`ZeroTally.exe`):** https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally.exe
+- **Microsoft Store (Windows, zero SmartScreen warning):** https://apps.microsoft.com/detail/9MTMGJQHH7BN
+- **Microsoft Store Deep Link (`9MTMGJQHH7BN`):** `ms-windows-store://pdp/?productid=9MTMGJQHH7BN`
+- **Windows Setup (`ZeroTally-Setup.exe`, unsigned direct download):** https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally-Setup.exe
+- **Windows Portable (`ZeroTally.exe`, unsigned direct download):** https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally.exe
 - **Linux Archive (`ZeroTally-Linux.tar.gz`):** https://sayanbiswas-git.github.io/zerotally-download/downloads/ZeroTally-Linux.tar.gz
 - **SHA-256 Checksums:** https://sayanbiswas-git.github.io/zerotally-download/downloads/SHA256SUMS.txt
