@@ -295,6 +295,7 @@ function applyDownloadConfig(cfg) {
   const map = [
     ["dlWindowsSetupLink", downloadState.urls.windows],
     ["dlWindowsPortableLink", downloadState.urls["windows-portable"]],
+    ["dlMacosBtn", downloadState.urls.macos],
     ["dlLinuxBtn", downloadState.urls.linux],
   ];
   map.forEach(([id, url]) => {

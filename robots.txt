@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sayanbiswas-git.github.io/zerotally-download/sitemap.xml
